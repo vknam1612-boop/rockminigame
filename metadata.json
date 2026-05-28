@@ -1,0 +1,8 @@
+{
+  "name": "Rockcafe Lucky Wheel",
+  "description": "Gamification landing page web app for ROCKCAFE 'DÁM THỬ SỨC?' campaign, featuring an interactive lucky wheel, daily missions, social check-ins, and reward showcases for Vietnamese coffee lovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
